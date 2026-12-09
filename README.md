@@ -9,9 +9,12 @@
   <span style="font-size:0.9em;color:#93aaa0">by Helix Solutions</span>
 </p>
 
+</div>
+
+
 <!-- badges:start -->
 
-[![CI](https://github.com/Hatemshalaby15071979/live-support-assistant/actions/workflows/.github/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/live-support-assistant/actions)
+[![CI](https://github.com/Hatemshalaby15071979/live-support-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/live-support-assistant/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 [![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/live-support-assistant)](https://github.com/Hatemshalaby15071979/live-support-assistant/commits/prog/main)
 ![status](https://img.shields.io/badge/ci-failure-red?label=failure%20(2026-12-09))
@@ -22,8 +25,6 @@
      number decays silently. Run the suite for a current figure;
      the CI badge above is the live status. -->
 <!-- badges:end -->
-
-</div>
 
 ## What is this?
 
