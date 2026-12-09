@@ -11,15 +11,16 @@
 
 <!-- badges:start -->
 
-[![CI](https://github.com/Hatemshalaby15071979/live-support-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/live-support-assistant/actions)
+[![CI](https://github.com/Hatemshalaby15071979/live-support-assistant/actions/workflows/Scheduled/badge.svg)](https://github.com/Hatemshalaby15071979/live-support-assistant/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
-![local verification](https://img.shields.io/badge/local%20verification-pass%20(2026--11--05)-brightgreen)
+[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/live-support-assistant)](https://github.com/Hatemshalaby15071979/live-support-assistant/commits/prog/main)
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-11-27))
 
-*Local verification measured 2026-11-05 on `prog/main`; the public GitHub repository is populated (default branch `prog/main`) and its hosted CI runs pass.*
+*Measured 2026-12-10 — CI **success**; head `96fc140` (2026-11-27); JavaScript.*
 
 <!-- No static test or coverage count is shown here: a frozen
      number decays silently. Run the suite for a current figure;
-     the local verification record below is dated evidence, not a live hosted result. -->
+     the CI badge above is the live status. -->
 <!-- badges:end -->
 
 </div>
