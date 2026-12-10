@@ -27,7 +27,7 @@
      the CI badge above is the live status. -->
 <!-- badges:end -->
 
-## What is this?
+## What this is and why it's here
 
 A support assistant that answers customer questions **from a tenant's own procedures**, and is designed to say "I'm not sure — let me get a human" instead of guessing.
 
